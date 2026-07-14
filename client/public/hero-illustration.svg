@@ -1,0 +1,69 @@
+<svg viewBox="0 0 520 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a developer working with AI and code">
+  <defs>
+    <linearGradient id="heroGrad1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="heroGrad2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Backdrop blob -->
+  <circle cx="260" cy="240" r="220" fill="url(#heroGrad1)" opacity="0.08"/>
+  <circle cx="380" cy="120" r="90" fill="url(#heroGrad2)" opacity="0.10"/>
+
+  <!-- Desk -->
+  <rect x="70" y="330" width="380" height="14" rx="7" fill="#0F172A" opacity="0.08"/>
+
+  <!-- Laptop -->
+  <g>
+    <rect x="150" y="210" width="220" height="130" rx="10" fill="#0F172A"/>
+    <rect x="162" y="222" width="196" height="98" rx="4" fill="#0B1220"/>
+    <!-- code lines on screen -->
+    <rect x="176" y="236" width="60" height="6" rx="3" fill="#4F46E5"/>
+    <rect x="176" y="250" width="100" height="6" rx="3" fill="#0EA5E9"/>
+    <rect x="176" y="264" width="80" height="6" rx="3" fill="#7C3AED"/>
+    <rect x="176" y="278" width="120" height="6" rx="3" fill="#4F46E5"/>
+    <rect x="176" y="292" width="70" height="6" rx="3" fill="#0EA5E9"/>
+    <rect x="176" y="306" width="95" height="6" rx="3" fill="#7C3AED"/>
+    <path d="M150 340 L370 340 L392 366 L128 366 Z" fill="#1E293B"/>
+  </g>
+
+  <!-- Person silhouette -->
+  <g>
+    <circle cx="260" cy="150" r="34" fill="#1E293B"/>
+    <path d="M200 236 Q260 190 320 236 L320 260 L200 260 Z" fill="#1E293B"/>
+  </g>
+
+  <!-- Floating badges: Python-ish -->
+  <g transform="translate(80,110)">
+    <rect width="70" height="70" rx="18" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+    <path d="M35 18 c-10 0 -12 5 -12 10 v7 h13 v3 h-18 c-5 0 -9 4 -9 12 s4 12 9 12 h6 v-8 c0 -6 5 -10 11 -10 h9 c5 0 9 -4 9 -9 v-8 c0 -9 -8 -9 -18 -9z" fill="#4F46E5"/>
+    <path d="M35 52 c10 0 12 -5 12 -10 v-7 h-13 v-3 h18 c5 0 9 -4 9 -12 s-4 -12 -9 -12 h-6 v8 c0 6 -5 10 -11 10 h-9 c-5 0 -9 4 -9 9 v8 c0 9 8 9 18 9z" fill="#7C3AED"/>
+  </g>
+
+  <!-- Floating badge: AI node graph -->
+  <g transform="translate(370,150)">
+    <rect width="80" height="80" rx="20" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+    <circle cx="40" cy="24" r="6" fill="#0EA5E9"/>
+    <circle cx="22" cy="52" r="6" fill="#4F46E5"/>
+    <circle cx="58" cy="52" r="6" fill="#7C3AED"/>
+    <circle cx="40" cy="58" r="4" fill="#0EA5E9"/>
+    <line x1="40" y1="24" x2="22" y2="52" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="40" y1="24" x2="58" y2="52" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="22" y1="52" x2="58" y2="52" stroke="#CBD5E1" stroke-width="2"/>
+  </g>
+
+  <!-- Floating badge: React-ish atom -->
+  <g transform="translate(60,300)">
+    <rect width="66" height="66" rx="16" fill="#fff" stroke="#E2E8F0" stroke-width="1.5"/>
+    <g transform="translate(33,33)">
+      <ellipse rx="20" ry="8" fill="none" stroke="#0EA5E9" stroke-width="2.5"/>
+      <ellipse rx="20" ry="8" fill="none" stroke="#4F46E5" stroke-width="2.5" transform="rotate(60)"/>
+      <ellipse rx="20" ry="8" fill="none" stroke="#7C3AED" stroke-width="2.5" transform="rotate(120)"/>
+      <circle r="4" fill="#0F172A"/>
+    </g>
+  </g>
+</svg>
