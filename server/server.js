@@ -1,6 +1,5 @@
 require('dotenv').config();
 
-const path = require('path');
 const express = require('express');
 const cors = require('cors');
 const helmet = require('helmet');
@@ -37,18 +36,6 @@ app.use('/api/contact', formLimiter, contactRoutes);
 app.get('/api/health', (req, res) => {
   res.json({ success: true, message: 'Server is running' });
 });
-
-// --- Serve the built React app in production ---
-// After running `npm run build` inside /client, the compiled assets land in
-// /client/dist. In development, run the Vite dev server separately (npm run dev
-// inside /client) and it will proxy /api requests here — see client/vite.config.js.
-if (process.env.NODE_ENV === 'production') {
-  const clientDist = path.join(__dirname, '..', 'client', 'dist');
-  app.use(express.static(clientDist));
-  app.get('*', (req, res) => {
-    res.sendFile(path.join(clientDist, 'index.html'));
-  });
-}
 
 // --- Centralized error handler ---
 app.use((err, req, res, next) => {
